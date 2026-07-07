@@ -19,14 +19,11 @@ Sistem iki farklı durumda çalışır:
 
 **1. Gaz Sızıntısı (Uyarı Modu)**
 
-* Sadece gaz değeri threshold'u aşarsa
-* LED yakılır (sessiz uyarı)
+* Sadece gaz değeri threshold'u aşarsa LED yakılır (sessiz uyarı).
 
 **2. Yangın (Alarm Modu)**
 
-* Hem sıcaklık hem gaz değeri eşik üstündeyse
-
-* LED + buzzer aktif olur
+* Hem sıcaklık hem gaz değeri eşik üstündeyse LED + buzzer aktif olur
 
 * Sensör verileri UART (Serial) üzerinden anlık olarak izlenebilir
 
