@@ -1,8 +1,8 @@
-🔥 Smart Fire Detection System
+***Smart Fire Detection System***
 
 Bu proje, sıcaklık ve gaz sensörlerinden alınan verileri birlikte değerlendirerek yangın riskini tespit eden basit bir gömülü sistem prototipidir.
 
-🛠️ Donanım
+***Donanım***
 
 * Arduino Uno
 * DHT11 (sıcaklık sensörü)
@@ -10,7 +10,7 @@ Bu proje, sıcaklık ve gaz sensörlerinden alınan verileri birlikte değerlend
 * Buzzer
 * Kırmızı LED
 
-⚙️ Nasıl Çalışır?
+***Nasıl Çalışır?***
 
 * DHT11 ile sıcaklık, MQ-2 ile gaz yoğunluğu okunur
 * Sensör verileri belirlenen eşik değerlerle karşılaştırılır
@@ -30,22 +30,15 @@ Sistem iki farklı durumda çalışır:
 
 * Sensör verileri UART (Serial) üzerinden anlık olarak izlenebilir
 
-📖 Teknik Notlar
+***Teknik Notlar***
 
 * Basit bir sensor fusion mantığı kullanıldı (AND koşulu)
 * Karar mekanizması if-else yapısı ile kuruldu
-* Sistem deterministik ve hızlı tepki verecek şekilde tasarlandı
 
-⚠️ Limitasyonlar
-
-* Sensörler kalibre edilmediği için ölçümler hassas değildir
-* Sabit threshold kullanıldığı için ortam koşullarına adaptif değildir
-
-💡 Geliştirme Fikirleri
+***Geliştirme Fikirleri***
 
 * Adaptive threshold
-* Sensör kalibrasyonu
-* ESP8266 ile uzaktan bildirim (IoT entegrasyonu)
+* ESP kullanarak veya arduino ile birlikte wifi modulu kullanarak uzaktan bildirim (IoT entegrasyonu)
 * Röle ile otomatik müdahale sistemi
 
 ***Not*** 
